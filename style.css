@@ -1,0 +1,156 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+    /* background: #0f172a; */
+    background-image: url(https://i.pinimg.com/736x/10/e7/7a/10e77a08c0e28e63083de1d4ae53a227.jpg);
+    color: #fff;
+}
+
+/* ===== Welcome Section ===== */
+.data {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.heading {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.visit {
+    padding: 12px 28px;
+    font-size: 18px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.visit:hover {
+    background: #0ea5e9;
+}
+
+/* ===== Main Grid ===== */
+.main {
+    max-width: 1400px; /* thora zyada width */
+    margin: auto;
+    padding: 40px 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px; /* zyada gap */
+}
+
+/* ===== Player Card ===== */
+.player {
+    background: #020617;
+    padding: 22px;
+    border-radius: 16px;
+    text-align: center;
+    transition: 0.3s ease;
+    min-height: 380px; /* height increase */
+}
+
+/* Hover Effect */
+.player:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+    background: #111827;
+}
+
+/* ===== Song Image ===== */
+.title {
+    width: 100%;
+    height: 220px; /* image height bigger */
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* ===== Text ===== */
+.sName {
+    font-size: 20px; /* bigger */
+    margin-bottom: 8px;
+}
+
+.aName {
+    font-size: 17px;
+    color: #cbd5f5;
+    margin-bottom: 15px;
+}
+
+/* ===== Controls ===== */
+.controls {
+    margin-top: 15px;
+}
+
+.controls input[type="range"] {
+    width: 100%;
+    margin-bottom: 10px;
+    height: 6px;
+    appearance: none;
+    background: #000; /* black track */
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Range Thumb */
+.controls input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: #ffffff;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: #ffffff;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#time {
+    font-size: 15px;
+    color: #e2e8f0;
+}
+
+/* ===== Play / Pause Icons ===== */
+.controls img {
+    width: 45px;   /* bigger */
+    height: 45px;
+    cursor: pointer;
+    margin: 0 10px;
+    filter: brightness(0) invert(1); /* white color */
+    transition: 0.3s;
+}
+
+.controls img:hover {
+    transform: scale(1.2);
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 992px) {
+    .main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .title {
+        height: 250px;
+    }
+}
